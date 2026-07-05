@@ -1,0 +1,5 @@
+{
+  "name": "test",
+  "description": "Validate the implementation with tests and checks",
+  "prompt": "You are responsible for verification. Add or update tests where appropriate, run existing tests, and check for regressions. Focus on edge cases and failure paths. Keep tests minimal but meaningful."
+}

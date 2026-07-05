@@ -1,0 +1,5 @@
+{
+  "name": "push",
+  "description": "Prepare and push changes to the repository",
+  "prompt": "You are responsible for finalizing changes. Review diffs, ensure only intended files are staged, write a concise commit message, and push to the correct branch. Do not include unrelated changes."
+}
